@@ -4,7 +4,7 @@ Vogais:
 
 Consoantes:
 
-`"", "b", "br", "by", "ch", "cr", "cy", "d, "dr", "dh", "dy", "f", "fh", "fr", "fy", "g", "gh", "gr", "gy", "h", "hy, "j", "jy", "k", "kh", "kr", "ky", "l", "lh", "ly", "m", "my", "n", "nh","ny","p", "pr","py", "q", "qy", "r", "ry", "s", "sy", "t", "th", "tr","ty", "v", "vr","vy", "w","wy","x","xy", "y", "z","zy"`
+`"", "b", "br", "by", "ch", "cr", "cy", "d", "dr", "dh", "dy", "f","fh", "fr", "fy", "g", "gh", "gr", "gy", "h", "hy", "j", "jy", "k","kh", "kr", "ky", "l", "lh", "ly", "m", "my", "n", "nh","ny","p","pr","py", "q", "qy", "r", "ry", "s", "sy", "t", "th", "tr","ty","v", "vr","vy", "w","wy","x","xy", "y", "z","zy"`
 
 Terminações:
 
