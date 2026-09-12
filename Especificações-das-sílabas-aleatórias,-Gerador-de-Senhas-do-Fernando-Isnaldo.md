@@ -4,8 +4,7 @@ Esta lista não visa reproduzir nenhuma língua em específica, mas apenas criar
 
 Cada sílaba é feita concatenando 1 consoante, 1 vogal e 1 terminação (consoante + vogal + terminaco), e depois unida num array do tipo String para seleção aleatória.
 
-**Aviso: Qualquer palavra encontrada nesta lista é uma mera coincidência matemática e decorre estritamente da união de fonemas
-Esta lista é estritamente resultado da concatenação de fonemas, e não uma escolha pessoal**
+**Aviso: Esta lista é estritamente resultado da concatenação de fonemas, e não uma escolha pessoal. Qualquer união de fonemas matematicamente relevante vai resultar em uma porcentagem de palavras conhecidas por efeito colateral**
 
 
 ### Com base nestas informações, aqui vai os elementos usados pra gerar cada sílaba
