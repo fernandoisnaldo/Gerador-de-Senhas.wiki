@@ -1,6 +1,8 @@
 Aqui vai um breve resumo sobre as regras usadas pra gerar sílabas aleatórias.
 
-Esta lista não visa reproduzir nenhuma língua em específica, mas apenas criar saídas que sejam pronunciaveis para facilitar o uso de senhas longas. **Qualquer palavra encontrada nesta lista é uma mera coincidência matemática**.
+Esta lista não visa reproduzir nenhuma língua em específica, mas apenas criar saídas que sejam pronunciaveis para facilitar o uso de senhas longas.
+
+**Qualquer palavra encontrada nesta lista é uma mera coincidência matemática**.
 
 Cada sílaba é feita concatenando 1 consoante, 1 vogal e 1 terminação (consoante + vogal + terminaco), e depois unida num array do tipo String para seleção aleatória.
 
