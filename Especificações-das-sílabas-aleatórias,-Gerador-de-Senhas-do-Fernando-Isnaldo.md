@@ -23,7 +23,7 @@ Terminações:
 
 ### Lista total de sílabas geradas a partir destas informações
 
-**Aviso: Esta lista é estritamente referência, e é resultado da concatenação de fonemas.**
+**Aviso: Esta lista é estritamente referência de pesquisa, e é resultado da concatenação de fonemas.**
 
 **Qualquer união de fonemas com quantia matematicamente relevante nos arrays, vai resultar em uma porcentagem de palavras conhecidas, sem endosso por parte do desenvolvimento. O processo de desenvolvimento escolhe diretamente os fonemas, e não as sílabas, e qualquer mudança nas sílabas afeta a segurança do gerador de sílabas**
 
