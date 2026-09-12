@@ -4,12 +4,11 @@ Esta lista não visa reproduzir nenhuma língua em específica, mas apenas criar
 
 Cada sílaba é feita concatenando 1 consoante, 1 vogal e 1 terminação (consoante + vogal + terminaco), e depois unida num array do tipo String para seleção aleatória.
 
-**Aviso: Esta lista é estritamente resultado da concatenação de fonemas, e não uma escolha pessoal.**
+**Aviso: Esta lista é estritamente resultado da concatenação de fonemas.**
 
-**Qualquer união de fonemas com quantia matematicamente relevante nos arrays vai resultar em uma porcentagem de palavras conhecidas, e elas estão meramente documentados para fins de pesquisas criptográficas.**
+Qualquer união de fonemas com quantia matematicamente relevante nos arrays vai resultar em uma porcentagem de palavras conhecidas, e elas estão documentadas aqui estritamente para fins de pesquisas criptográficas.
 
-
-### Com base nestas informações, aqui vai os elementos usados pra gerar cada sílaba
+### Com base nestas informações, aqui vai as listas de elementos usados pra gerar cada sílaba
 
 Consoantes:
 
