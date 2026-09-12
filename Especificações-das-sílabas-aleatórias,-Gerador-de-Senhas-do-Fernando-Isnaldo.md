@@ -1,10 +1,21 @@
-Vogais:
+Aqui vai um breve resumo sobre as regras usadas pra gerar sílabas aleatórias.
 
-`"a", "ae", "ai", "ao", "au", "e", "ei", "eo", "eu", "i", "ia", "ie" , "io", "iu", "o", "oa", "oe", "oi", "ou", "u", "ua", "ue", "ui", "uo"`
+Esta lista não visa reproduzir nenhuma língua em específica, mas apenas criar saídas que sejam pronunciaveis para facilitar o uso de senhas longas.
+
+Cada sílaba é feita concatenando 1 consoante, 1 vogal e 1 terminação (consoante + vogal + terminaco), e depois unida num array do tipo String para seleção aleatória.
+
+Com base nestas informações, aqui vai os elementos usados pra gerar cada sílaba.
+
+
 
 Consoantes:
 
 `"", "b", "br", "by", "c", "ch", "cr", "cy", "d", "dr", "dh", "dy", "f","fh", "fr", "fy", "g", "gh", "gr", "gy", "h", "hy", "j", "jy", "k","kh", "kr", "ky", "l", "lh", "ly", "m", "my", "n", "nh","ny","p","pr","py", "q", "qy", "r", "ry", "s", "sy", "t", "th", "tr","ty","v", "vr","vy", "w", "wh","wy","x","xy", "y", "z", "zh","zy"`
+
+Vogais:
+
+`"a", "ae", "ai", "ao", "au", "e", "ei", "eo", "eu", "i", "ia", "ie" , "io", "iu", "o", "oa", "oe", "oi", "ou", "u", "ua", "ue", "ui", "uo"`
+
 
 Terminações:
 
