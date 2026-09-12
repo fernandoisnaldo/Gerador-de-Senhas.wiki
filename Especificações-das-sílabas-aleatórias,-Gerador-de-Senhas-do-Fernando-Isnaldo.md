@@ -12,7 +12,7 @@ Consoantes:
 
 Vogais:
 
-`"a", "ae", "ai", "ao", "au", "e", "ea", "ei", "eo", "eu", "i", "ia","ie" , "io", "iu", "o", "oa", "oe", "oi", "ou", "u", "ua", "ue","ui", "uo""
+`"a", "ae", "ai", "ao", "au", "e", "ea", "ei", "eo", "eu", "i", "ia","ie" , "io", "iu", "o", "oa", "oe", "oi", "ou", "u", "ua", "ue","ui", "uo""`
 
 
 Terminações:
