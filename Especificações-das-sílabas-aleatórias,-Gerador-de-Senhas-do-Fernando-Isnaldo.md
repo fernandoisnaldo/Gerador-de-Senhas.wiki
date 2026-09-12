@@ -4,7 +4,7 @@ Esta lista não visa reproduzir nenhuma língua em específica, mas apenas criar
 
 Cada sílaba é feita concatenando 1 consoante, 1 vogal e 1 terminação (consoante + vogal + terminaco), e depois unida num array do tipo String para seleção aleatória.
 
-Com base nestas informações, aqui vai os elementos usados pra gerar cada sílaba.
+### Com base nestas informações, aqui vai os elementos usados pra gerar cada sílaba.
 
 
 
