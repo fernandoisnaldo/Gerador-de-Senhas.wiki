@@ -2,7 +2,7 @@ Aqui vai um breve resumo sobre as regras usadas pra gerar sílabas aleatórias.
 
 O modo sílaba (-s, --sil, --silaba) não visa reproduzir nenhuma linguagem específica, mas apenas criar saídas que sejam pronunciaveis para facilitar o uso de senhas longas.
 
-Cada sílaba é feita concatenando 1 consoante, 1 vogal e 1 terminação (consoante + vogal + terminaco), e depois unida num array do tipo String para seleção aleatória.
+Cada sílaba é feita concatenando 1 consoante, 1 vogal e 1 terminação (consoante + vogal + terminaco), e depois unido num array do tipo String para seleção aleatória.
 
 ### Com base nestas informações, aqui vai as listas de elementos usados pra gerar cada sílaba
 Nota: Todas as contagens também incluem as Strings nulas
