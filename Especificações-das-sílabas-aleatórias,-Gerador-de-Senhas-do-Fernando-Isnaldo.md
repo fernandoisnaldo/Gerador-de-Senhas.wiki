@@ -26,7 +26,7 @@ Terminações: (42)
 
 **Aviso: Esta lista é resultado da concatenação de fonemas.**
 
-**Qualquer união de fonemas com quantia matematicamente relevante nos arrays, vai resultar em uma porcentagem de palavras conhecidas, mesmo sem endosso por parte do desenvolvimento. O processo de desenvolvimento escolhe diretamente os fonemas, e não as sílabas, e qualquer mudança nas sílabas afeta a segurança do gerador de sílabas**
+**Qualquer união de fonemas com quantia matematicamente relevante nos arrays, vai resultar em uma porcentagem de palavras conhecidas, mesmo sem endosso por parte do desenvolvimento. O processo de desenvolvimento escolhe diretamente os fonemas, e não as sílabas, e qualquer mudança nas sílabas afeta a segurança criptográfica do gerador de sílabas**
 
 Sílabas: (108780)
 [silabas.txt](https://github.com/user-attachments/files/32152822/silabas.txt)
