@@ -28,5 +28,7 @@ Terminações: (58)
 
 **Qualquer união de fonemas com quantia matematicamente relevante nos arrays, vai resultar em uma porcentagem de palavras conhecidas, mesmo sem endosso por parte do desenvolvimento. O processo de desenvolvimento escolhe diretamente os fonemas, e não as sílabas, e qualquer mudança nas sílabas afeta a segurança criptográfica do gerador de sílabas**
 
+Devido a um elevado número de sílabas, elas estão no arquivo de texto com 1,5 MB de tamanho.
+
 Sílabas: 167388
 [silabas.txt](https://github.com/user-attachments/files/32160630/silabas.txt)
