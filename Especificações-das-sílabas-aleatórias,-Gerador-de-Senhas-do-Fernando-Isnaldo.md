@@ -11,14 +11,14 @@ Consoantes: (74)
 
 `"", "b", "bl", "br", "by", "c", "ch", "cr","cl", "cy", "d", "dr", "dh", "dy", "f","fh","fl", "fr", "fy", "g","gl", "gh", "gr", "gy", "h", "hy", "j", "jy", "k","kh","kl", "kr", "ky", "l","ll", "lh", "ly", "m", "my", "n", "nt", "nh","ny","p","ph", "phr","pl","pr","py", "q", "qy", "r", "ry", "s", "st", "str", "sy", "t", "th","tr","ty", "v", "vr","vy", "w", "wh","wy","x","xy", "y", "z","zz", "zh","zy"`
 
-Vogais: (35)
+Vogais: (39)
 
-`"a", "aa", "ae", "ai", "ao", "aoe", "au", "aue", "e", "ea", "eai", "ee", "ei","eo", "eu", "i", "ia", "ie", "io", "iu", "o", "oa", "oe", "oi", "oo", "ou", "u","ua","uai", "ue","ui", "uia", "uo", "uoa", "uou"`
+`"a", "aa", "ae", "ai", "ao", "aoe", "au", "aue", "e", "ea", "eai", "eao", "ee", "ei","eo", "eu", "eua", "i", "ia", "iao", "ie", "io", "iu", "o", "oa", "oe", "oi", "oo","ou","u","ua","uai", "uao", "ue","ui", "uia", "uo", "uoa", "uou"`
 
 
-Terminações: (42)
+Terminações: (58)
 
-`"","b", "bb", "ck", "d", "dd", "f", "ff", "g", "gg", "gl", "h","j","k","l","ll","m","mp","n", "nn", "nd","ng","p","pp","pt","r", "rr","s", "ss", "sd", "sh", "sk", "t","tt","th","tk", "w", "wd", "wm","wn","y","yk"`
+`"","b", "bb", "c", "cc", "ck", "d", "dd", "f", "ff", "g", "gg", "gl", "h","j","k","l","ll","m","mp","n", "nn", "nd","ng","p","pp","pt", "q", "qq","r", "rn", "rr","s", "sn","ss","sd","sh", "sk", "t","tt","th","tk", "v","vv", "w", "wd", "wm","wn" ,"ww", "x","xx","y","yk","yx", "yy", "yz","z", "zz"`
 
 
 
@@ -28,5 +28,5 @@ Terminações: (42)
 
 **Qualquer união de fonemas com quantia matematicamente relevante nos arrays, vai resultar em uma porcentagem de palavras conhecidas, mesmo sem endosso por parte do desenvolvimento. O processo de desenvolvimento escolhe diretamente os fonemas, e não as sílabas, e qualquer mudança nas sílabas afeta a segurança criptográfica do gerador de sílabas**
 
-Sílabas: (108780)
-[silabas.txt](https://github.com/user-attachments/files/32152822/silabas.txt)
+Sílabas: 167388
+[silabas.txt](https://github.com/user-attachments/files/32160630/silabas.txt)
