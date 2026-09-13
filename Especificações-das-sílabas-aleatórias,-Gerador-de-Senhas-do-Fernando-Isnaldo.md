@@ -30,5 +30,5 @@ Terminações: (58)
 
 Devido a um elevado número de sílabas, elas estão no arquivo de texto com 1,5 MB de tamanho.
 
-Sílabas: 167388
+Sílabas: (167388)
 [silabas.txt](https://github.com/user-attachments/files/32160630/silabas.txt)
