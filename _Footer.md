@@ -1,4 +1,3 @@
 Copyright © Fernando isnaldo Silva de Faria
-Esta documentação pode ser reproduzida nos termos da Creative Commons BY 4.0 International
 
-https://creativecommons.org/licenses/by/4.0/
+Esta documentação pode ser reproduzida nos termos da Creative Commons BY 4.0 International: https://creativecommons.org/licenses/by/4.0/
