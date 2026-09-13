@@ -5,7 +5,7 @@ O modo sílaba (-s, --sil, --silaba) não visa reproduzir nenhuma linguagem espe
 Cada sílaba é feita concatenando 1 consoante, 1 vogal e 1 terminação (consoante + vogal + terminaco), e depois unindo-as num array do tipo String para seleção aleatória.
 
 ### Com base nestas informações, aqui vai as listas de elementos usados pra gerar cada sílaba
-Nota: Todas as contagens também incluem as Strings nulas, pois as strings nulas também são usadas pra formar sílabas.
+Nota: Todas as contagens também incluem as Strings nulas, pois as Strings nulas também são usadas pra formar sílabas.
 
 Consoantes: (74)
 
