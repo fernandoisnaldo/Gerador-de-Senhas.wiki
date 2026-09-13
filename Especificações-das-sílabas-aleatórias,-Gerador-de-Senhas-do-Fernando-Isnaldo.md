@@ -1,6 +1,6 @@
 Aqui vai um breve resumo sobre as regras usadas pra gerar sílabas aleatórias.
 
-O programa não visa reproduzir nenhuma linguagem específica, mas apenas criar saídas que sejam pronunciaveis para facilitar o uso de senhas longas.
+O modo sílaba (-s, --sil, --silaba) não visa reproduzir nenhuma linguagem específica, mas apenas criar saídas que sejam pronunciaveis para facilitar o uso de senhas longas.
 
 Cada sílaba é feita concatenando 1 consoante, 1 vogal e 1 terminação (consoante + vogal + terminaco), e depois unida num array do tipo String para seleção aleatória.
 
