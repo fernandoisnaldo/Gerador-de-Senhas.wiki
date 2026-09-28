@@ -6,6 +6,8 @@ Cada sílaba é feita concatenando 1 consoante, 1 vogal e 1 terminação (consoa
 
 Observação: Atualmente o modo sílabas só é usado na [versão web](https://github.com/fernandoisnaldo/Gerador-de-Senhas-Web) desse programa.
 
+Até seria possível implementar na versão Java CLI, mas consideramos preferível manter a versão Java mais simples e sem necessidade futura de filtros de conteúdo.
+
 ### Com base nestas informações, aqui vai as listas de elementos usados pra gerar cada sílaba
 Nota: Todas as contagens também incluem as Strings nulas, pois as Strings nulas também são usadas pra formar sílabas.
 
