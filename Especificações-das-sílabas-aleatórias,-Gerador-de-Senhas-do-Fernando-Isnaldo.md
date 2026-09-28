@@ -1,11 +1,13 @@
 Aqui vai um breve resumo sobre as regras usadas pra gerar sílabas aleatórias.
 
-O modo sílaba (-s, --sil, --silaba) não visa reproduzir nenhuma linguagem específica, mas apenas criar saídas que sejam memorizáveis ou anotáveis para facilitar o uso de senhas longas.
+O modo sílaba não visa reproduzir nenhuma linguagem específica, mas apenas criar saídas que sejam memorizáveis ou anotáveis para facilitar o uso de senhas longas.
 
 Cada sílaba é feita concatenando 1 consoante, 1 vogal e 1 terminação (consoante + vogal + terminaco), e depois unindo-as num array do tipo String para seleção aleatória.
 
 ### Com base nestas informações, aqui vai as listas de elementos usados pra gerar cada sílaba
 Nota: Todas as contagens também incluem as Strings nulas, pois as Strings nulas também são usadas pra formar sílabas.
+
+Observação: Atualmente o modo sílabas só é usado na [versão web](https://github.com/fernandoisnaldo/Gerador-de-Senhas-Web) desse programa.
 
 Consoantes: (74)
 
