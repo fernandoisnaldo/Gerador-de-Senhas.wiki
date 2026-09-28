@@ -4,10 +4,10 @@ O modo sílaba não visa reproduzir nenhuma linguagem específica, mas apenas cr
 
 Cada sílaba é feita concatenando 1 consoante, 1 vogal e 1 terminação (consoante + vogal + terminaco), e depois unindo-as num array do tipo String para seleção aleatória.
 
+Observação: Atualmente o modo sílabas só é usado na [versão web](https://github.com/fernandoisnaldo/Gerador-de-Senhas-Web) desse programa.
+
 ### Com base nestas informações, aqui vai as listas de elementos usados pra gerar cada sílaba
 Nota: Todas as contagens também incluem as Strings nulas, pois as Strings nulas também são usadas pra formar sílabas.
-
-Observação: Atualmente o modo sílabas só é usado na [versão web](https://github.com/fernandoisnaldo/Gerador-de-Senhas-Web) desse programa.
 
 Consoantes: (74)
 
